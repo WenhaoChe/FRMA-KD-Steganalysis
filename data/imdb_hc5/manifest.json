@@ -1,0 +1,35 @@
+{
+  "name": "imdb_hc5",
+  "benchmark": "GS-Llama / IMDB (Bai et al. 2024; ADG ACL 2021)",
+  "corpus": "imdb",
+  "algorithm": "HC5",
+  "seed": 3407,
+  "leakage": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "splits": {
+    "train": {
+      "path": "train.csv",
+      "total": 2800,
+      "cover": 1400,
+      "stego": 1400,
+      "sha256": "04bfb8bc6d6a572c1c8bd4acb8f42df745e80beaeac325dacdc2aa47d4c702d7"
+    },
+    "val": {
+      "path": "val.csv",
+      "total": 800,
+      "cover": 400,
+      "stego": 400,
+      "sha256": "c376f4268ae8c8372ee4ea08c535c0ec3e06c792c7fb7a0c7a8a75cd2a84a72f"
+    },
+    "test": {
+      "path": "test.csv",
+      "total": 400,
+      "cover": 200,
+      "stego": 200,
+      "sha256": "732d5a93b133d5fe3594ada066ceb233e0d11e079a6f1c44d65442d274c70da0"
+    }
+  }
+}

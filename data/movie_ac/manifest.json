@@ -1,0 +1,35 @@
+{
+  "name": "movie_ac",
+  "benchmark": "VAE-Stega (IEEE TIFS 2021)",
+  "corpus": "movie",
+  "algorithm": "AC",
+  "origin": "/Users/jack/Code/schoolwork/digital_content_security/experiments/lab03_steganalysis/outputs/data/lsgc_movie_ac_721",
+  "leakage": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "splits": {
+    "train": {
+      "path": "train.csv",
+      "total": 2800,
+      "cover": 1400,
+      "stego": 1400,
+      "sha256": "6d2d39c6520cdd5f6db0b7c81b11b2c69fb969f50cb1bb16fbd164386a805fed"
+    },
+    "val": {
+      "path": "val.csv",
+      "total": 800,
+      "cover": 400,
+      "stego": 400,
+      "sha256": "a32761e6f2a21b1bbb90d1428534eb5533d7c9f1eae3f200f52386d8d3cf0b1e"
+    },
+    "test": {
+      "path": "test.csv",
+      "total": 400,
+      "cover": 200,
+      "stego": 200,
+      "sha256": "e21b00f8b6ab5ea7ebb870da17f048264aed71e33097b161679b77728a6094c6"
+    }
+  }
+}

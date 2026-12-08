@@ -1,0 +1,38 @@
+{
+  "name": "algo_mix",
+  "benchmark": "Mixed Multi-Algorithm (IMDB AC+HC5+ADG)",
+  "sources": [
+    "imdb_ac",
+    "imdb_adg",
+    "imdb_hc5"
+  ],
+  "seed": 3409,
+  "leakage": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "splits": {
+    "train": {
+      "path": "train.csv",
+      "total": 2800,
+      "cover": 1400,
+      "stego": 1400,
+      "sha256": "39a3faf25091a0291da9c1549ef4e7c22edf7b3e5046e9aa38849c2913109d8a"
+    },
+    "val": {
+      "path": "val.csv",
+      "total": 800,
+      "cover": 400,
+      "stego": 400,
+      "sha256": "33b6152c85c743ddc839132680bddbe106b0450bfd73229a0e75afe9d0179116"
+    },
+    "test": {
+      "path": "test.csv",
+      "total": 400,
+      "cover": 200,
+      "stego": 200,
+      "sha256": "b2d2debb4d2bda352f3472c5cdd08f734a59413f57a606aa95a1d32ba68316e5"
+    }
+  }
+}

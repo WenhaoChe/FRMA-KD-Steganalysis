@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "hf_endpoint": "https://hf-mirror.com",
+  "data_dir": "data",
+  "runs_dir": "outputs/runs",
+  "cache_dir": "outputs/teacher_cache",
+  "figures_dir": "outputs/figures",
+  "models": {
+    "teacher": "Qwen/Qwen3-8B",
+    "student_06b": "Qwen/Qwen3-0.6B",
+    "student_17b": "Qwen/Qwen3-1.7B",
+    "bert": "google-bert/bert-base-uncased"
+  },
+  "datasets": [
+    "movie_ac",
+    "news_ac",
+    "twitter_ac",
+    "imdb_ac",
+    "imdb_hc5",
+    "imdb_adg",
+    "corpus_mix",
+    "algo_mix"
+  ],
+  "teacher_train": {
+    "epochs": 5,
+    "batch_size": 16,
+    "grad_accum": 1,
+    "eval_batch_size": 32,
+    "lr": 1e-4,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "max_length": 160,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "lora_dropout": 0.1,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+  },
+  "student_train": {
+    "epochs": 6,
+    "batch_size": 32,
+    "grad_accum": 1,
+    "eval_batch_size": 64,
+    "lr": 2e-4,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "max_length": 160,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "lora_dropout": 0.1,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+  },
+  "kd": {
+    "temperature": 2.0,
+    "alpha": 0.5,
+    "gamma": 1.0,
+    "lambda_feat": 0.5,
+    "lambda_rel": 0.5,
+    "filter_teacher_errors": true
+  },
+  "baselines": {
+    "fcn": {
+      "epochs": 10,
+      "batch_size": 32,
+      "lr": 1e-3,
+      "weight_decay": 0.01,
+      "max_length": 128,
+      "embed_size": 128,
+      "dropout": 0.2
+    },
+    "zou": {
+      "epochs": 8,
+      "batch_size": 32,
+      "lr": 5e-5,
+      "weight_decay": 0.01,
+      "max_length": 128,
+      "hidden_dim": 256,
+      "dropout": 0.2
+    }
+  }
+}

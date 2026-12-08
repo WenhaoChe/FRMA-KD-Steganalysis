@@ -1,0 +1,35 @@
+{
+  "name": "twitter_ac",
+  "benchmark": "VAE-Stega (IEEE TIFS 2021)",
+  "corpus": "twitter",
+  "algorithm": "AC",
+  "origin": "/Users/jack/Code/schoolwork/digital_content_security/experiments/lab03_steganalysis/outputs/data/lsgc_twitter_ac_721",
+  "leakage": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "splits": {
+    "train": {
+      "path": "train.csv",
+      "total": 2800,
+      "cover": 1400,
+      "stego": 1400,
+      "sha256": "b25ca1356da365255df05926723d57ff02a1b92d39afcb868f61c03b8972bf12"
+    },
+    "val": {
+      "path": "val.csv",
+      "total": 800,
+      "cover": 400,
+      "stego": 400,
+      "sha256": "29d9dc51d93bf3c750bf73509b4fa5e7f7965079b44725d0be9cd5b1c2948699"
+    },
+    "test": {
+      "path": "test.csv",
+      "total": 400,
+      "cover": 200,
+      "stego": 200,
+      "sha256": "e6cb5bb80c52b1dd9b69138efcb9779fdee3d63c226861d0add34319edfe12a9"
+    }
+  }
+}

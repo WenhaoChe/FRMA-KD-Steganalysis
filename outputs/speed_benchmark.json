@@ -1,0 +1,26 @@
+[
+  {
+    "model": "/data1/bupt_lhl/cwh_final_paper/models/Qwen3-0.6B",
+    "deploy_params_m": 616.24,
+    "peak_infer_vram_gb": 1.279,
+    "latency_bs1_ms": 57.45,
+    "throughput_bs32_sps": 307.0,
+    "role": "student_06b"
+  },
+  {
+    "model": "/data1/bupt_lhl/cwh_final_paper/models/Qwen3-1.7B",
+    "deploy_params_m": 1755.44,
+    "peak_infer_vram_gb": 3.523,
+    "latency_bs1_ms": 57.09,
+    "throughput_bs32_sps": 173.7,
+    "role": "student_17b"
+  },
+  {
+    "model": "/data1/bupt_lhl/cwh_final_paper/models/Qwen3-8B",
+    "deploy_params_m": 7655.71,
+    "peak_infer_vram_gb": 14.831,
+    "latency_bs1_ms": 73.79,
+    "throughput_bs32_sps": 57.6,
+    "role": "teacher"
+  }
+]
